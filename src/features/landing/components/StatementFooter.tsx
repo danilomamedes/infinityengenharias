@@ -29,12 +29,19 @@ export function StatementFooter({ brand, contact }: StatementFooterProps) {
             distance={16}
           />
 
-          <Magnet padding={36} magnetStrength={5} maxOffset={9}>
+          <Magnet
+            padding={36}
+            magnetStrength={5}
+            maxOffset={9}
+            wrapperClassName="w-full sm:w-auto"
+            innerClassName="w-full sm:w-auto"
+          >
             <ActionLink
               href={contact.whatsappQuoteUrl}
               target="_blank"
               rel="noopener noreferrer"
               variant="primary"
+              className="w-full sm:w-auto"
             >
               <span>{contact.ctaLabel}</span>
               <ArrowUpRight size={18} aria-hidden="true" className="btn-icon-shift" />

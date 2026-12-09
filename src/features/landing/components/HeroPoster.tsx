@@ -116,19 +116,30 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
           <p className="lead text-ink-2">{hero.lead}</p>
 
           <div className="hero-actions">
-            <Magnet padding={36} magnetStrength={5} maxOffset={9}>
+            <Magnet
+              padding={36}
+              magnetStrength={5}
+              maxOffset={9}
+              wrapperClassName="w-full sm:w-auto"
+              innerClassName="w-full sm:w-auto"
+            >
               <ActionLink
                 href={whatsappQuoteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 variant="primary"
+                className="w-full sm:w-auto"
               >
                 <span>{hero.primaryCtaLabel}</span>
                 <ArrowUpRight size={18} aria-hidden="true" className="btn-icon-shift" />
               </ActionLink>
             </Magnet>
 
-            <ActionLink href={hero.secondaryCtaHref} variant="quiet">
+            <ActionLink
+              href={hero.secondaryCtaHref}
+              variant="quiet"
+              className="w-full sm:w-auto"
+            >
               <span>{hero.secondaryCtaLabel}</span>
               <ArrowDown size={16} aria-hidden="true" className="text-accent" />
             </ActionLink>

@@ -185,12 +185,19 @@ export function InstallmentPlanner({
                 </p>
               </div>
 
-              <Magnet padding={28} magnetStrength={5} maxOffset={8}>
+              <Magnet
+                padding={28}
+                magnetStrength={5}
+                maxOffset={8}
+                wrapperClassName="w-full sm:w-auto"
+                innerClassName="w-full sm:w-auto"
+              >
                 <ActionLink
                   href={quoteHref}
                   target="_blank"
                   rel="noopener noreferrer"
                   variant="primary"
+                  className="w-full sm:w-auto"
                 >
                   <span>{paymentSection.ctaLabel}</span>
                   <ArrowUpRight size={18} aria-hidden="true" className="btn-icon-shift" />
