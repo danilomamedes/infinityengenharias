@@ -133,7 +133,7 @@ const LANDING_CONTENT: LandingContentDto = {
   ],
   hero: {
     kicker: "Goiânia e região",
-    headline: "Reformas e obras em Goiânia em até 12x sem juros.",
+    headline: "Reformas e Construção em 12 vezes sem juros.",
     lead: "Reformas residenciais, construção de casas, reparos e segurança eletrônica com mão de obra parcelada no cartão.",
     primaryCtaLabel: "Solicitar orçamento gratuito",
     secondaryCtaLabel: "Ver serviços",
