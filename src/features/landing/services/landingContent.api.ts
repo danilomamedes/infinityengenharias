@@ -143,8 +143,8 @@ const LANDING_CONTENT: LandingContentDto = {
       "Residência contemporânea iluminada no crepúsculo com fachada em concreto, madeira e espelho d'água em projeto residencial da Infinity Engenharias",
     imageWidth: 1344,
     imageHeight: 756,
-    videoMp4Src: "/assets/editorial/hero-conceitual.mp4",
-    videoWebmSrc: "/assets/editorial/hero-conceitual.webm",
+    videoMp4Src: "/assets/editorial/hero-video.mp4",
+    videoWebmSrc: "/assets/editorial/hero-video.webm",
   },
   locationBand: {
     heading: "Atendimento em Goiânia e região.",
@@ -177,9 +177,9 @@ const LANDING_CONTENT: LandingContentDto = {
         ctaLabel: "Orçar reforma",
         imageSrc: "/assets/editorial/service-reformas.jpg",
         imageAlt:
-          "Sala residencial com pé-direito duplo, bancada em travertino, marcenaria ripada e iluminação indireta quente",
-        imageWidth: 1344,
-        imageHeight: 756,
+          "Profissional assentando revestimento em pedra natural de grande formato em parede de sala residencial com pé-direito duplo",
+        imageWidth: 1024,
+        imageHeight: 768,
         points: [
           "Transformação completa do seu espaço",
           "Projetos personalizados",
@@ -193,9 +193,9 @@ const LANDING_CONTENT: LandingContentDto = {
         ctaLabel: "Orçar construção",
         imageSrc: "/assets/editorial/service-construcao.jpg",
         imageAlt:
-          "Plantas arquitetônicas, régua de escala em latão, amostras de pedra e madeira e chaves residenciais sobre mesa técnica",
-        imageWidth: 1344,
-        imageHeight: 756,
+          "Engenheiro revisando plantas no canteiro e equipe estruturando casa contemporânea de dois pavimentos em concreto aparente e forro de madeira",
+        imageWidth: 1024,
+        imageHeight: 768,
         points: [
           "Do projeto à entrega das chaves",
           "Acompanhamento técnico",
@@ -209,9 +209,9 @@ const LANDING_CONTENT: LandingContentDto = {
         ctaLabel: "Orçar reparo",
         imageSrc: "/assets/editorial/service-reparos.jpg",
         imageAlt:
-          "Perfil embutido de iluminação em parede de pedra escura sendo calibrado com alinhamento a laser e ferramentas técnicas",
-        imageWidth: 1344,
-        imageHeight: 756,
+          "Técnico eletricista com multímetro e maleta organizada realizando manutenção em quadro elétrico embutido em parede de concreto e madeira ripada",
+        imageWidth: 1024,
+        imageHeight: 768,
         points: [
           "Atendimento rápido",
           "Solução definitiva",
@@ -225,9 +225,9 @@ const LANDING_CONTENT: LandingContentDto = {
         ctaLabel: "Orçar segurança",
         imageSrc: "/assets/editorial/service-seguranca.jpg",
         imageAlt:
-          "Fachada residencial em concreto e madeira com câmera perimetral discreta e painel biométrico integrado",
-        imageWidth: 1344,
-        imageHeight: 756,
+          "Técnico instalando câmera de segurança eletrônica discreta sob o beiral de madeira e concreto aparente de uma fachada residencial",
+        imageWidth: 1024,
+        imageHeight: 768,
         points: [
           "Sistemas modernos",
           "Instalação profissional",

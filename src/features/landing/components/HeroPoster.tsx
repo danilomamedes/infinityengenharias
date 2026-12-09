@@ -5,6 +5,7 @@ import Magnet from "@/components/react-bits/Magnet";
 import ShinyText from "@/components/react-bits/ShinyText";
 import { ActionLink } from "@/components/ui/button";
 import type { LandingContentDto } from "@/features/landing/services/landingContent.api";
+import { cn } from "@/lib/utils";
 
 interface HeroPosterProps {
   hero: LandingContentDto["hero"];
@@ -14,6 +15,8 @@ interface HeroPosterProps {
 export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [reducedMotion, setReducedMotion] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
+  const [videoFailed, setVideoFailed] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
@@ -23,6 +26,8 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
     mq.addEventListener("change", sync);
     return () => mq.removeEventListener("change", sync);
   }, []);
+
+  const showVideo = !reducedMotion && !videoFailed;
 
   const togglePlayback = () => {
     const video = videoRef.current;
@@ -44,28 +49,38 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
       data-enter=""
     >
       <div className="hero-photo-layer" aria-hidden="true">
-        {reducedMotion ? (
-          <img
-            src={hero.imageSrc}
-            alt={hero.imageAlt}
-            width={hero.imageWidth}
-            height={hero.imageHeight}
-            className="hero-photo"
-            fetchPriority="high"
-          />
-        ) : (
+        <img
+          src={hero.imageSrc}
+          alt={hero.imageAlt}
+          width={hero.imageWidth}
+          height={hero.imageHeight}
+          className="hero-photo hero-photo--fallback"
+          fetchPriority="high"
+        />
+
+        {showVideo && (
           <video
             ref={videoRef}
-            className="hero-photo"
+            className={cn(
+              "hero-photo hero-video-layer",
+              videoReady && "hero-video-layer--ready"
+            )}
             autoPlay
             muted
             loop
             playsInline
             preload="metadata"
             poster={hero.imageSrc}
+            onCanPlay={() => setVideoReady(true)}
+            onPlaying={() => setVideoReady(true)}
+            onError={() => setVideoFailed(true)}
           >
             <source src={hero.videoWebmSrc} type="video/webm" />
-            <source src={hero.videoMp4Src} type="video/mp4" />
+            <source
+              src={hero.videoMp4Src}
+              type="video/mp4"
+              onError={() => setVideoFailed(true)}
+            />
           </video>
         )}
       </div>
@@ -121,7 +136,7 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
         </div>
       </div>
 
-      {!reducedMotion && (
+      {showVideo && videoReady && (
         <button
           type="button"
           className="hero-video-toggle"
