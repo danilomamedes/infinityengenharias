@@ -45,14 +45,14 @@ export function StatementFooter({ brand, contact }: StatementFooterProps) {
         <div className="footer-contact-grid">
           <div className="flex flex-col gap-[var(--space-xs)]">
             <span className="text-[length:var(--text-sm)] text-muted">Endereço</span>
-            <p className="inline-flex items-start gap-[var(--space-xs)] text-ink text-[length:var(--text-md)] pt-[var(--space-xs)]">
+            <address className="not-italic inline-flex items-start gap-[var(--space-xs)] text-ink text-[length:var(--text-md)] pt-[var(--space-xs)]">
               <MapPin
                 size={16}
                 aria-hidden="true"
                 className="shrink-0 text-accent mt-[var(--space-2xs)]"
               />
               <span>{contact.address}</span>
-            </p>
+            </address>
           </div>
 
           <div className="flex flex-col gap-[var(--space-3xs)]">
