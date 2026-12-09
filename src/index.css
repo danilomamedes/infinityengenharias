@@ -144,24 +144,6 @@
     font: inherit;
   }
 
-  @media (max-width: 64rem) {
-    :root {
-      --gutter: 20px;
-      --section-gap-s: 76px;
-      --section-gap: 96px;
-    }
-  }
-
-  @media (max-width: 40rem) {
-    :root {
-      --gutter: 10px;
-      --section-gap-s: 48px;
-      --section-gap: 64px;
-      --gap-columns: 14px;
-      --banner-height: 68px;
-    }
-  }
-
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;

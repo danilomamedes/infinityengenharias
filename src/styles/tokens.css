@@ -91,3 +91,21 @@
   --tracking-display: -0.028em;
   --display-weight: 500;
 }
+
+@media (max-width: 64rem) {
+  :root {
+    --gutter: 24px;
+    --section-gap-s: 76px;
+    --section-gap: 96px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+    --section-gap-s: 52px;
+    --section-gap: 68px;
+    --gap-columns: 16px;
+    --banner-height: 70px;
+  }
+}
