@@ -146,7 +146,7 @@
 
   @media (max-width: 64rem) {
     :root {
-      --gutter: 28px;
+      --gutter: 20px;
       --section-gap-s: 76px;
       --section-gap: 96px;
     }
@@ -154,11 +154,11 @@
 
   @media (max-width: 40rem) {
     :root {
-      --gutter: 18px;
-      --section-gap-s: 56px;
-      --section-gap: 72px;
-      --gap-columns: 20px;
-      --banner-height: 72px;
+      --gutter: 12px;
+      --section-gap-s: 52px;
+      --section-gap: 68px;
+      --gap-columns: 16px;
+      --banner-height: 70px;
     }
   }
 
@@ -1278,15 +1278,15 @@
     .figure-card,
     .planner-console,
     .timeline-step-card {
-      padding: var(--space-lg);
+      padding: var(--space-md);
     }
 
     .planner-benefit-row {
-      padding: var(--space-md);
+      padding: var(--space-sm);
     }
 
     .slider-well {
-      padding: var(--space-md);
+      padding: var(--space-sm) var(--space-md);
     }
 
     .service-chapter-head {
@@ -1295,11 +1295,11 @@
     }
 
     .timeline-spine-wrap {
-      padding-left: var(--space-lg);
+      padding-left: var(--space-md);
     }
 
     .timeline-node {
-      left: calc(-1 * var(--space-lg) + 1px);
+      left: calc(-1 * var(--space-md) + 1px);
     }
 
     .footer-email-link {
@@ -1307,8 +1307,8 @@
     }
 
     .wa-widget-wrap {
-      right: var(--space-md);
-      bottom: var(--space-md);
+      right: var(--space-sm);
+      bottom: var(--space-sm);
     }
   }
 
