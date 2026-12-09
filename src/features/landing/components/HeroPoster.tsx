@@ -5,6 +5,7 @@ import Magnet from "@/components/react-bits/Magnet";
 import ShinyText from "@/components/react-bits/ShinyText";
 import { ActionLink } from "@/components/ui/button";
 import type { LandingContentDto } from "@/features/landing/services/landingContent.api";
+import { buildWhatsAppUrl } from "@/features/landing/utils/whatsapp";
 import { cn } from "@/lib/utils";
 
 interface HeroPosterProps {
@@ -28,6 +29,10 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
   }, []);
 
   const showVideo = !reducedMotion && !videoFailed;
+  const heroQuoteHref = buildWhatsAppUrl(
+    whatsappQuoteUrl,
+    "Olá, Infinity Engenharias! Gostaria de solicitar um orçamento gratuito para reforma ou construção em até 12x sem juros."
+  );
 
   const togglePlayback = () => {
     const video = videoRef.current;
@@ -124,7 +129,7 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
               innerClassName="w-full sm:w-auto"
             >
               <ActionLink
-                href={whatsappQuoteUrl}
+                href={heroQuoteHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 variant="primary"

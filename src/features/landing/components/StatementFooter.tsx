@@ -3,6 +3,7 @@ import BlurText from "@/components/react-bits/BlurText";
 import Magnet from "@/components/react-bits/Magnet";
 import { ActionLink } from "@/components/ui/button";
 import type { LandingContentDto } from "@/features/landing/services/landingContent.api";
+import { buildWhatsAppUrl } from "@/features/landing/utils/whatsapp";
 
 interface StatementFooterProps {
   brand: LandingContentDto["brand"];
@@ -11,6 +12,14 @@ interface StatementFooterProps {
 
 export function StatementFooter({ brand, contact }: StatementFooterProps) {
   const currentYear = new Date().getFullYear();
+  const footerQuoteHref = buildWhatsAppUrl(
+    contact.whatsappQuoteUrl,
+    "Olá, Infinity Engenharias! Gostaria de solicitar um orçamento gratuito para minha obra."
+  );
+  const directWhatsAppHref = buildWhatsAppUrl(
+    contact.whatsappDirectUrl,
+    "Olá, Infinity Engenharias! Vim pelo site e gostaria de falar com a equipe."
+  );
 
   return (
     <footer id="contato" className="statement-footer">
@@ -37,7 +46,7 @@ export function StatementFooter({ brand, contact }: StatementFooterProps) {
             innerClassName="w-full sm:w-auto"
           >
             <ActionLink
-              href={contact.whatsappQuoteUrl}
+              href={footerQuoteHref}
               target="_blank"
               rel="noopener noreferrer"
               variant="primary"
@@ -86,7 +95,7 @@ export function StatementFooter({ brand, contact }: StatementFooterProps) {
               <span>{contact.instagramHandle}</span>
             </a>
             <a
-              href={contact.whatsappDirectUrl}
+              href={directWhatsAppHref}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-contact-link"

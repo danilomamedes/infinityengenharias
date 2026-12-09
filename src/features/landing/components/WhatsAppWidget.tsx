@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import { ActionLink, Button } from "@/components/ui/button";
 import type { LandingContentDto } from "@/features/landing/services/landingContent.api";
+import { buildWhatsAppUrl } from "@/features/landing/utils/whatsapp";
 
 interface WhatsAppWidgetProps {
   widget: LandingContentDto["whatsappWidget"];
@@ -23,6 +24,10 @@ function WhatsAppIcon() {
 
 export function WhatsAppWidget({ widget }: WhatsAppWidgetProps) {
   const [open, setOpen] = useState(false);
+  const widgetHref = buildWhatsAppUrl(
+    widget.whatsappUrl,
+    "Olá, Infinity Engenharias! Vim pelo site e gostaria de solicitar um orçamento gratuito."
+  );
 
   useEffect(() => {
     if (!open) return;
@@ -88,7 +93,7 @@ export function WhatsAppWidget({ widget }: WhatsAppWidgetProps) {
           </div>
 
           <ActionLink
-            href={widget.whatsappUrl}
+            href={widgetHref}
             target="_blank"
             rel="noopener noreferrer"
             variant="primary"

@@ -5,6 +5,7 @@ import { ActionLink } from "@/components/ui/button";
 import { scrollToSection } from "@/features/landing/hooks/useLenisScroll";
 import { useScrollProgress } from "@/features/landing/hooks/useScrollProgress";
 import type { LandingContentDto } from "@/features/landing/services/landingContent.api";
+import { buildWhatsAppUrl } from "@/features/landing/utils/whatsapp";
 import { cn } from "@/lib/utils";
 
 interface MastheadNavProps {
@@ -16,6 +17,10 @@ interface MastheadNavProps {
 export function MastheadNav({ brand, navigation, contact }: MastheadNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const isScrolled = useScrollProgress(36);
+  const navQuoteHref = buildWhatsAppUrl(
+    contact.whatsappQuoteUrl,
+    "Olá, Infinity Engenharias! Vim pelo site e gostaria de solicitar um orçamento gratuito."
+  );
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -104,7 +109,7 @@ export function MastheadNav({ brand, navigation, contact }: MastheadNavProps) {
               </a>
 
               <ActionLink
-                href={contact.whatsappQuoteUrl}
+                href={navQuoteHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 variant="quiet"
@@ -208,7 +213,7 @@ export function MastheadNav({ brand, navigation, contact }: MastheadNavProps) {
                   transition={{ duration: 0.3, delay: 0.22, ease: [0.16, 1, 0.3, 1] }}
                 >
                   <ActionLink
-                    href={contact.whatsappQuoteUrl}
+                    href={navQuoteHref}
                     target="_blank"
                     rel="noopener noreferrer"
                     variant="primary"
