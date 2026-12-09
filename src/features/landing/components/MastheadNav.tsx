@@ -78,10 +78,45 @@ export function MastheadNav({ brand, navigation, contact }: MastheadNavProps) {
               ))}
             </nav>
 
-            <div className="flex lg:hidden items-center">
+            <a
+              href="#topo"
+              aria-label={`${brand.name}, início`}
+              className="lg:justify-self-center inline-flex items-center shrink-0 min-h-[44px]"
+              onClick={() => setMenuOpen(false)}
+            >
+              <img
+                src={brand.logoSrc}
+                alt={brand.name}
+                width={brand.logoWidth}
+                height={brand.logoHeight}
+                className="h-11 sm:h-14 w-auto max-w-none shrink-0"
+                fetchPriority="high"
+              />
+            </a>
+
+            <div className="lg:justify-self-end flex items-center gap-[var(--space-sm)]">
+              <a
+                href={contact.phoneHref}
+                className="masthead-phone hidden xl:inline-flex items-center gap-[var(--space-xs)]"
+              >
+                <Phone size={15} aria-hidden="true" className="shrink-0 text-accent" />
+                <span>{contact.phoneDisplay}</span>
+              </a>
+
+              <ActionLink
+                href={contact.whatsappQuoteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="quiet"
+                className="hidden md:inline-flex"
+              >
+                <span>Pedir orçamento</span>
+                <ArrowUpRight size={15} aria-hidden="true" className="btn-icon-shift text-accent" />
+              </ActionLink>
+
               <button
                 type="button"
-                className="mobile-menu-toggle"
+                className="mobile-menu-toggle lg:hidden"
                 aria-expanded={menuOpen}
                 aria-controls="mobile-nav-drawer"
                 aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
@@ -108,43 +143,6 @@ export function MastheadNav({ brand, navigation, contact }: MastheadNavProps) {
                   />
                 </span>
               </button>
-            </div>
-
-            <a
-              href="#topo"
-              aria-label={`${brand.name}, início`}
-              className="justify-self-center inline-flex items-center shrink-0 min-h-[44px]"
-              onClick={() => setMenuOpen(false)}
-            >
-              <img
-                src={brand.logoSrc}
-                alt={brand.name}
-                width={brand.logoWidth}
-                height={brand.logoHeight}
-                className="h-11 sm:h-14 w-auto max-w-none shrink-0"
-                fetchPriority="high"
-              />
-            </a>
-
-            <div className="justify-self-end flex items-center gap-[var(--space-sm)]">
-              <a
-                href={contact.phoneHref}
-                className="masthead-phone hidden xl:inline-flex items-center gap-[var(--space-xs)]"
-              >
-                <Phone size={15} aria-hidden="true" className="shrink-0 text-accent" />
-                <span>{contact.phoneDisplay}</span>
-              </a>
-
-              <ActionLink
-                href={contact.whatsappQuoteUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                variant="quiet"
-                className="hidden md:inline-flex"
-              >
-                <span>Pedir orçamento</span>
-                <ArrowUpRight size={15} aria-hidden="true" className="btn-icon-shift text-accent" />
-              </ActionLink>
             </div>
           </div>
         </div>

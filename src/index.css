@@ -154,11 +154,11 @@
 
   @media (max-width: 40rem) {
     :root {
-      --gutter: 12px;
-      --section-gap-s: 52px;
-      --section-gap: 68px;
-      --gap-columns: 16px;
-      --banner-height: 70px;
+      --gutter: 10px;
+      --section-gap-s: 48px;
+      --section-gap: 64px;
+      --gap-columns: 14px;
+      --banner-height: 68px;
     }
   }
 
@@ -1218,6 +1218,9 @@
 
   @media (max-width: 64rem) {
     .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: var(--space-sm);
     }
 
@@ -1278,15 +1281,15 @@
     .figure-card,
     .planner-console,
     .timeline-step-card {
-      padding: var(--space-md);
+      padding: var(--space-sm) var(--space-md);
     }
 
     .planner-benefit-row {
-      padding: var(--space-sm);
+      padding: var(--space-xs) var(--space-2xs);
     }
 
     .slider-well {
-      padding: var(--space-sm) var(--space-md);
+      padding: var(--space-sm);
     }
 
     .service-chapter-head {
