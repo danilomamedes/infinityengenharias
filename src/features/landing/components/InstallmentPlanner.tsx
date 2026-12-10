@@ -125,6 +125,7 @@ export function InstallmentPlanner({
                   value={budget}
                   locale="pt-BR"
                   format={BRL_FORMAT}
+                  fontSize="inherit"
                   duration={0.5}
                   bounce={0.08}
                   textColor="var(--color-ink)"
@@ -172,12 +173,13 @@ export function InstallmentPlanner({
                 <span className="text-[length:var(--text-sm)] text-muted">
                   Parcela estimada sem juros
                 </span>
-                <p className="rb-counter-monthly inline-flex items-baseline gap-[var(--space-xs)]">
-                  <span className="num">{`${installments}x de`}</span>
+                <p className="rb-counter-monthly inline-flex flex-wrap items-baseline gap-x-[var(--space-xs)]">
+                  <span className="num whitespace-nowrap">{`${installments}x de`}</span>
                   <Counter
                     value={Math.round(monthlyInstallment)}
                     locale="pt-BR"
                     format={BRL_FORMAT}
+                    fontSize="inherit"
                     duration={0.55}
                     bounce={0.12}
                     textColor="var(--color-accent)"
