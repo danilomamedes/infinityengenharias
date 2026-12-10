@@ -5,12 +5,16 @@
 >
   <url>
     <loc>https://infinityengenharias.com.br/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://infinityengenharias.com.br/assets/og-image.jpg</image:loc>
+      <image:title>Infinity Engenharias: Reformas e Construção em 12 vezes sem juros</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://infinityengenharias.com.br/assets/editorial/hero-cinema.jpg</image:loc>
-      <image:title>Infinity Engenharias: reformas e construção de casas em Goiânia</image:title>
+      <image:title>Infinity Engenharias em Goiânia e região</image:title>
     </image:image>
     <image:image>
       <image:loc>https://infinityengenharias.com.br/assets/editorial/service-reformas.jpg</image:loc>
@@ -19,6 +23,14 @@
     <image:image>
       <image:loc>https://infinityengenharias.com.br/assets/editorial/service-construcao.jpg</image:loc>
       <image:title>Construção de Casas em Goiânia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://infinityengenharias.com.br/assets/editorial/service-reparos.jpg</image:loc>
+      <image:title>Reparos e Manutenção em Goiânia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://infinityengenharias.com.br/assets/editorial/service-seguranca.jpg</image:loc>
+      <image:title>Segurança Eletrônica em Goiânia</image:title>
     </image:image>
   </url>
 </urlset>
