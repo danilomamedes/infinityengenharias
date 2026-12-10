@@ -1000,9 +1000,9 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: var(--space-xs) var(--space-sm);
+    padding: 0;
     border-radius: var(--radius-part);
-    background: var(--color-badge-ground);
+    background: transparent;
     transition: transform var(--dur-short) var(--ease-out);
   }
 
