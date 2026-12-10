@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowDown, ArrowUpRight, Pause, Play } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import BlurText from "@/components/react-bits/BlurText";
 import Magnet from "@/components/react-bits/Magnet";
 import ShinyText from "@/components/react-bits/ShinyText";
@@ -18,7 +18,6 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
   const [reducedMotion, setReducedMotion] = useState(false);
   const [videoReady, setVideoReady] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
-  const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -33,18 +32,6 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
     whatsappQuoteUrl,
     "Olá, Infinity Engenharias! Gostaria de solicitar um orçamento gratuito para reforma ou construção em até 12x sem juros."
   );
-
-  const togglePlayback = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.paused) {
-      void video.play();
-      setIsPaused(false);
-    } else {
-      video.pause();
-      setIsPaused(true);
-    }
-  };
 
   return (
     <section
@@ -151,22 +138,6 @@ export function HeroPoster({ hero, whatsappQuoteUrl }: HeroPosterProps) {
           </div>
         </div>
       </div>
-
-      {showVideo && videoReady && (
-        <button
-          type="button"
-          className="hero-video-toggle"
-          aria-pressed={isPaused}
-          aria-label={isPaused ? "Reproduzir vídeo de fundo" : "Pausar vídeo de fundo"}
-          onClick={togglePlayback}
-        >
-          {isPaused ? (
-            <Play size={16} aria-hidden="true" />
-          ) : (
-            <Pause size={16} aria-hidden="true" />
-          )}
-        </button>
-      )}
     </section>
   );
 }

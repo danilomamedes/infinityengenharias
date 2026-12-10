@@ -622,37 +622,6 @@
     gap: var(--space-sm);
   }
 
-  .hero-video-toggle {
-    position: absolute;
-    right: var(--gutter);
-    bottom: var(--space-lg);
-    z-index: var(--z-raised);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    border: 0;
-    border-radius: var(--radius-pill);
-    background: color-mix(in oklab, var(--color-paper-2) 72%, transparent);
-    backdrop-filter: blur(10px);
-    box-shadow: inset 0 0 0 1px var(--color-rule);
-    color: var(--color-ink-2);
-    cursor: pointer;
-    transition:
-      background-color var(--dur-short) var(--ease-out),
-      color var(--dur-short) var(--ease-out),
-      box-shadow var(--dur-short) var(--ease-out),
-      transform var(--dur-micro) var(--ease-out);
-  }
-
-  .hero-video-toggle:hover {
-    background: color-mix(in oklab, var(--color-accent) 16%, var(--color-paper-2));
-    box-shadow: inset 0 0 0 1px var(--color-rule-accent);
-    color: var(--color-accent);
-    transform: translate3d(0, -2px, 0);
-  }
-
   .js-motion [data-enter] .hero-enter-item {
     animation: hero-enter-up var(--dur-enter) var(--ease-out) both;
   }
@@ -1251,17 +1220,11 @@
       min-height: 100dvh;
       align-items: flex-end;
       padding-top: calc(var(--banner-height) + var(--space-xl));
-      padding-bottom: calc(var(--space-2xl) + 52px);
+      padding-bottom: var(--space-xl);
     }
 
     .hero-photo {
       object-position: center center;
-    }
-
-    .hero-video-toggle {
-      top: calc(var(--banner-height) + var(--space-sm));
-      bottom: auto;
-      right: var(--gutter);
     }
 
     .hero-actions {
