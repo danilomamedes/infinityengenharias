@@ -688,21 +688,25 @@
 
   .rb-counter-budget {
     font-family: var(--font-display);
-    font-size: clamp(1.375rem, 4.5vw, 1.95rem);
+    font-size: 6.25rem;
     font-weight: 600;
-    line-height: 1.05;
+    line-height: 1;
     color: var(--color-ink);
     max-width: 100%;
   }
 
   .rb-counter-monthly {
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 5.2vw, 2.35rem);
+    font-size: clamp(1.85rem, 2.5vw, 2.5rem);
     font-weight: 600;
     line-height: 1.08;
     letter-spacing: var(--tracking-display);
     color: var(--color-accent);
     max-width: 100%;
+  }
+
+  .rb-counter-num {
+    font-size: 6.25rem;
   }
 
   .figure-card {
@@ -975,12 +979,14 @@
   }
 
   .payments-strip {
-    margin-top: var(--space-2xl);
+    margin-top: var(--space-xs);
+    padding-top: var(--space-md);
+    border-top: var(--rule-hair) solid var(--color-rule);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-lg);
+    gap: var(--space-md);
   }
 
   .payments-grid {
@@ -1274,6 +1280,12 @@
 
     .slider-well {
       padding: var(--space-sm);
+    }
+
+    .rb-counter-budget,
+    .rb-counter-monthly,
+    .rb-counter-num {
+      font-size: clamp(1.375rem, 6.2vw, 2rem);
     }
 
     .service-chapter-head {

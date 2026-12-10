@@ -126,6 +126,7 @@ export function InstallmentPlanner({
                   locale="pt-BR"
                   format={BRL_FORMAT}
                   fontSize="inherit"
+                  className="rb-counter-num"
                   duration={0.5}
                   bounce={0.08}
                   textColor="var(--color-ink)"
@@ -180,6 +181,7 @@ export function InstallmentPlanner({
                     locale="pt-BR"
                     format={BRL_FORMAT}
                     fontSize="inherit"
+                    className="rb-counter-num"
                     duration={0.55}
                     bounce={0.12}
                     textColor="var(--color-accent)"
@@ -206,31 +208,31 @@ export function InstallmentPlanner({
                 </ActionLink>
               </Magnet>
             </div>
-          </SpotlightCard>
-        </div>
 
-        <div className="payments-strip">
-          <p className="text-muted text-[length:var(--text-sm)]">
-            {paymentSection.cardsNote}
-          </p>
-          <ul
-            className="payments-grid list-none m-0 p-0"
-            aria-label="Meios de pagamento aceitos"
-          >
-            {paymentSection.methods.map((method) => (
-              <li key={method.id} className="payment-badge-cell">
-                <img
-                  src={method.src}
-                  alt={method.name}
-                  width={60}
-                  height={40}
-                  loading="lazy"
-                  decoding="async"
-                  className="payment-badge"
-                />
-              </li>
-            ))}
-          </ul>
+            <div className="payments-strip">
+              <p className="text-muted text-[length:var(--text-sm)]">
+                {paymentSection.cardsNote}
+              </p>
+              <ul
+                className="payments-grid list-none m-0 p-0"
+                aria-label="Meios de pagamento aceitos"
+              >
+                {paymentSection.methods.map((method) => (
+                  <li key={method.id} className="payment-badge-cell">
+                    <img
+                      src={method.src}
+                      alt={method.name}
+                      width={60}
+                      height={40}
+                      loading="lazy"
+                      decoding="async"
+                      className="payment-badge"
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </SpotlightCard>
         </div>
       </div>
     </section>
