@@ -54,11 +54,11 @@ export function WhatsAppWidget({ widget }: WhatsAppWidgetProps) {
               <img
                 src={widget.avatarSrc}
                 alt={widget.chatTitle}
-                width={600}
-                height={600}
+                width={1024}
+                height={1024}
                 loading="lazy"
                 decoding="async"
-                className="h-11 w-11 rounded-[var(--radius-part)] object-cover shrink-0"
+                className="h-11 w-11 rounded-[var(--radius-pill)] object-cover shrink-0"
               />
               <div className="min-w-0">
                 <div className="flex items-center gap-[var(--space-xs)]">

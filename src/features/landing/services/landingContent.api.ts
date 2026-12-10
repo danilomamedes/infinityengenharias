@@ -311,9 +311,9 @@ const LANDING_CONTENT: LandingContentDto = {
     ctaLabel: "Solicitar orçamento gratuito",
   },
   whatsappWidget: {
-    chatTitle: "Infinity +",
+    chatTitle: "Infinity Engenharias",
     chatSubtitle: "12 Anos Construindo Confiança",
-    senderName: "Infinity+",
+    senderName: "Infinity Engenharias",
     welcomeMessage: "Ei, como posso te ajudar hoje?",
     buttonLabel: "Solicitar orçamento gratuito",
     avatarSrc: "/assets/fotos/perfil-whatsapp.jpg",
