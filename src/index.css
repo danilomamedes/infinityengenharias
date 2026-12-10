@@ -1234,7 +1234,15 @@
 
     .payments-grid {
       width: 100%;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--space-xs);
+    }
+
+    .payment-badge {
+      width: 100%;
+      height: auto;
+      max-height: 28px;
+      object-fit: contain;
     }
   }
 
