@@ -304,8 +304,8 @@ const LANDING_CONTENT: LandingContentDto = {
     phoneHref: "tel:62984965368",
     email: "tl_felipe@hotmail.com",
     emailHref: "mailto:tl_felipe@hotmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Or%C3%A7amento%20-%20Infinity%20Engenharias",
-    whatsappQuoteUrl: "https://wa.me/5562981209231",
-    whatsappDirectUrl: "https://wa.me/5562984965368",
+    whatsappQuoteUrl: "https://wa.me/556284965368",
+    whatsappDirectUrl: "https://wa.me/556284965368",
     instagramUrl: "https://www.instagram.com/infinityengenharias",
     instagramHandle: "@infinityengenharias",
     ctaLabel: "Solicitar orçamento gratuito",
@@ -317,7 +317,7 @@ const LANDING_CONTENT: LandingContentDto = {
     welcomeMessage: "Ei, como posso te ajudar hoje?",
     buttonLabel: "Solicitar orçamento gratuito",
     avatarSrc: "/assets/fotos/perfil-whatsapp.jpg",
-    whatsappUrl: "https://wa.me/5562984965368",
+    whatsappUrl: "https://wa.me/556284965368",
   },
 };
 
